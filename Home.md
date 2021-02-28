@@ -18,5 +18,11 @@ Welcome to the the-Repository wiki!
 
 # Functions
 
+## void initialiseAudio(void)
+- Setups up the audio by initialising the DAC
+
+## void setupAudio(void)
+- Creates the sine table
+
 
 
