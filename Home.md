@@ -15,14 +15,15 @@ Welcome to the the-Repository wiki!
 1. #include "interfacing.h"
 1. /* USER CODE END Includes */
 
-
 # Functions
 
 ## void initialiseAudio(void)
-- Setups up the audio by initialising the DAC
+- Sets up the audio by initialising the DAC
 
 ## void setupAudio(void)
 - Creates the sine table
 
+## void mainWhileLoop(void)
+- Checks if the first or second half of the buffer is full and fills the required buffer.
 
 
